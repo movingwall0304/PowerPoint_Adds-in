@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui"
+          onLoad="Ribbon_Load">
+
+  <ribbon>
+    <tabs>
+      <tab id="SmartChartTab" label="Smart Chart">
+
+        <!-- Charts Group -->
+        <group id="ChartsGroup" label="Charts">
+
+          <button id="InsertWaterfallChart"
+                  label="Waterfall"
+                  size="large"
+                  imageMso="ChartColumnClustered"
+                  screentip="Insert Waterfall Chart"
+                  supertip="Insert a waterfall chart showing the cumulative effect of sequential positive or negative values."
+                  onAction="OnInsertWaterfallChart"/>
+
+          <button id="InsertMekkoChart"
+                  label="Mekko"
+                  size="large"
+                  imageMso="ChartBar"
+                  screentip="Insert Mekko Chart"
+                  supertip="Insert a Mekko (Marimekko) chart for market share analysis."
+                  onAction="OnInsertMekkoChart"
+                  enabled="false"/>
+
+          <button id="InsertGanttChart"
+                  label="Gantt"
+                  size="large"
+                  imageMso="ChartStacked"
+                  screentip="Insert Gantt Chart"
+                  supertip="Insert a Gantt chart for project timeline visualization."
+                  onAction="OnInsertGanttChart"
+                  enabled="false"/>
+
+        </group>
+
+        <!-- Data Group -->
+        <group id="DataGroup" label="Data">
+
+          <button id="LinkExcelData"
+                  label="Link Excel"
+                  size="large"
+                  imageMso="DataFromExcel"
+                  screentip="Link Excel Data"
+                  supertip="Link chart data to an Excel range for automatic updates."
+                  onAction="OnLinkExcelData"/>
+
+          <button id="EditChartData"
+                  label="Edit Data"
+                  size="normal"
+                  imageMso="TableEdit"
+                  screentip="Edit Chart Data"
+                  supertip="Edit the data for the selected chart."
+                  onAction="OnEditChartData"/>
+
+          <button id="RefreshData"
+                  label="Refresh"
+                  size="normal"
+                  imageMso="Refresh"
+                  screentip="Refresh Data"
+                  supertip="Refresh linked data from external sources."
+                  onAction="OnRefreshData"/>
+
+        </group>
+
+        <!-- Format Group -->
+        <group id="FormatGroup" label="Format">
+
+          <button id="ChartStyles"
+                  label="Styles"
+                  size="normal"
+                  imageMso="ChartStyle"
+                  screentip="Chart Styles"
+                  supertip="Apply a different style to the selected chart."
+                  onAction="OnChartStyles"/>
+
+          <button id="ChartColors"
+                  label="Colors"
+                  size="normal"
+                  imageMso="ThemeColorsGallery"
+                  screentip="Chart Colors"
+                  supertip="Change the color scheme of the selected chart."
+                  onAction="OnChartColors"/>
+
+        </group>
+
+      </tab>
+    </tabs>
+  </ribbon>
+
+</customUI>

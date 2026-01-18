@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>SmartChartAddin.PowerPoint</RootNamespace>
+    <AssemblyName>SmartChartAddin.PowerPoint</AssemblyName>
+
+    <!-- VSTO Settings -->
+    <StartAction>Program</StartAction>
+    <StartProgram>$(ProgramFiles)\Microsoft Office\root\Office16\POWERPNT.EXE</StartProgram>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Office Interop Assemblies -->
+    <PackageReference Include="Microsoft.Office.Interop.PowerPoint" Version="15.0.4797.1004" />
+    <PackageReference Include="Microsoft.Office.Interop.Excel" Version="15.0.4795.1001" />
+
+    <!-- VSTO Runtime -->
+    <PackageReference Include="Microsoft.Office.Tools.Common" Version="10.0.60828" />
+
+    <!-- For color conversion -->
+    <PackageReference Include="System.Drawing.Common" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SmartChartAddin.Core\SmartChartAddin.Core.csproj" />
+  </ItemGroup>
+
+</Project>
